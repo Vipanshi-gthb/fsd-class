@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* Color Palette - Dark Mode Defaults */
+  --bg-dark-base: #111314;
+  --bg-dark-surface: #191c1d;
+  --bg-dark-card: #202526;
+  --bg-dark-hover: #2a3030;
+
+  --border-dark: rgba(255, 255, 255, 0.08);
+  --border-dark-highlight: rgba(240, 126, 67, 0.5);
+
+  --text-dark-main: #f3f4f6;
+  --text-dark-muted: #9ca3af;
+  --text-dark-dim: #6b7280;
+
+  /* Color Palette - Light Mode Override */
+  --bg-light-base: #f4f0e8;
+  --bg-light-surface: #fbfaf6;
+  --bg-light-card: #fffdf8;
+  --bg-light-hover: #ebe6dc;
+
+  --border-light: #d9d2c5;
+  --border-light-highlight: rgba(207, 91, 48, 0.4);
+
+  --text-light-main: #0f172a;
+  --text-light-muted: #64748b;
+  --text-light-dim: #94a3b8;
+
+  /* Accent Colors */
+  --accent-primary: #e8753d;
+  --accent-primary-hover: #cf5b30;
+  --accent-emerald: #39b889;
+  --accent-emerald-bg: rgba(57, 184, 137, 0.13);
+  --accent-rose: #ec6a68;
+  --accent-rose-bg: rgba(236, 106, 104, 0.13);
+  --accent-amber: #eab45b;
+  --accent-amber-bg: rgba(234, 180, 91, 0.14);
+  --accent-indigo: #f09a69;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  --shadow-glow: 0 0 24px rgba(232, 117, 61, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-dark-base);
+  background-image: radial-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 18px 18px;
+  color: var(--text-dark-main);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+body.light-mode {
+  background-color: var(--bg-light-base);
+  background-image: radial-gradient(rgba(91, 76, 58, 0.07) 1px, transparent 1px);
+  color: var(--text-light-main);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+button {
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: var(--font-body);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(156, 163, 175, 0.3);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(156, 163, 175, 0.5);
+}
